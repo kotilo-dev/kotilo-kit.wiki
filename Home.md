@@ -1,4 +1,4 @@
-# Kotilo Kit 1.1.2 User Guide
+# Kotilo Kit 1.1.3 User Guide
 
 Kotilo Kit is an offline, keyboard-first developer toolbox. It bundles the small conversions you do ten times a day (Base64, JSON, JWT, timestamps, regular expressions, hashes and more) into one desktop app and one command-line tool. Nothing leaves your machine: Kit makes no network calls, collects no telemetry and keeps no clipboard history.
 

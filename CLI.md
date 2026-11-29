@@ -4,13 +4,13 @@ Kit's tools are also available in a terminal. The command-line tool uses the sam
 
 ## Run it
 
-From a release, the CLI is a single file. Download `kotilo-kit-cli-1.1.2.cjs` from the [releases page](https://github.com/kotilo-dev/kotilo-kit/releases/latest) and run it with Node 20 or newer:
+From a release, the CLI is a single file. Download `kotilo-kit-cli-v1.1.3.cjs` from the [releases page](https://github.com/kotilo-dev/kotilo-kit/releases/latest) and run it with Node 20 or newer:
 
 ```sh
-node kotilo-kit-cli-1.1.2.cjs base64 decode < in.txt
+node kotilo-kit-cli-v1.1.3.cjs base64 decode < in.txt
 ```
 
-On this wiki, `kotilo kit` stands for that command. If you want a short name, make an alias or a small wrapper script, for example `alias kotilo-kit='node /path/to/kotilo-kit-cli-1.1.2.cjs'`.
+On this wiki, `kotilo kit` stands for that command. If you want a short name, make an alias or a small wrapper script, for example `alias kotilo-kit='node /path/to/kotilo-kit-cli-v1.1.3.cjs'`.
 
 From a clone of the source repository, `pnpm kit <tool> …` runs the same CLI.
 
@@ -54,7 +54,7 @@ kotilo kit jwt --help
 | `--json` | Print the result with its metadata as JSON. For `list` and `detect` it prints the list as JSON. |
 | `--lang tr` | Use Turkish messages and names (`--lang en` for English). |
 | `--tz <zone>` | Time zone for the tool. |
-| `--version` | Print `kotilo-kit 1.1.2`. |
+| `--version` | Print `kotilo-kit 1.1.3`. |
 
 The language is chosen from `--lang`, then the `KOTILO_LANG` environment variable, then `LC_ALL`, `LC_MESSAGES` and `LANG`, then the system language. For example, `KOTILO_LANG=tr`.
 

@@ -46,7 +46,7 @@ When it finishes, Kit says "<name> <version> installed from kit-tools." For an u
 kotilo kit add slug
 ```
 
-With the single-file CLI that is `node kotilo-kit-cli-1.1.2.cjs add slug`. Kit prints what it will connect to, then asks "Connect and install? [y/N]". Type `y` or `yes` to continue; anything else cancels with "Cancelled. Nothing was downloaded."
+With the single-file CLI that is `node kotilo-kit-cli-v1.1.3.cjs add slug`. Kit prints what it will connect to, then asks "Connect and install? [y/N]". Type `y` or `yes` to continue; anything else cancels with "Cancelled. Nothing was downloaded."
 
 | Flag | Meaning |
 |---|---|

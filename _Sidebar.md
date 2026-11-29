@@ -1,4 +1,4 @@
-**[Kotilo Kit 1.1.2](Home)**
+**[Kotilo Kit 1.1.3](Home)**
 
 **Get started**
 - [Installation](Installation)

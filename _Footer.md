@@ -1,1 +1,1 @@
-Kotilo Kit 1.1.2 · MIT License · [Source](https://github.com/kotilo-dev/kotilo-kit) · [Releases](https://github.com/kotilo-dev/kotilo-kit/releases/latest) · [Report a bug](https://github.com/kotilo-dev/kotilo-kit/issues) · Offline, no telemetry, no clipboard history
+Kotilo Kit 1.1.3 · MIT License · [Source](https://github.com/kotilo-dev/kotilo-kit) · [Releases](https://github.com/kotilo-dev/kotilo-kit/releases/latest) · [Report a bug](https://github.com/kotilo-dev/kotilo-kit/issues) · Offline, no telemetry, no clipboard history

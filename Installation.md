@@ -11,7 +11,7 @@ Open the [latest release](https://github.com/kotilo-dev/kotilo-kit/releases/late
 | Windows | MSI, `setup.exe` | Each is 25 MB or smaller. |
 | macOS | Universal `.dmg` | One file for Intel and Apple silicon; 25 MB or smaller. |
 | Linux | `.AppImage`, `.deb` | The `.deb` is 25 MB or smaller. The AppImage embeds WebKitGTK and is about 80 MB. |
-| Any system with Node 20 or newer | `kotilo-kit-cli-1.1.2.cjs` | The command-line tool, one file. See [CLI](CLI). |
+| Any system with Node 20 or newer | `kotilo-kit-cli-v1.1.3.cjs` | The command-line tool, one file. See [CLI](CLI). |
 
 ## Install on Windows
 
@@ -42,10 +42,10 @@ The tray menu has four entries: **Open** (the full window), **Palette**, **Theme
 
 ## The command-line tool
 
-Download `kotilo-kit-cli-1.1.2.cjs` from the same release and run it with Node 20 or newer:
+Download `kotilo-kit-cli-v1.1.3.cjs` from the same release and run it with Node 20 or newer:
 
 ```sh
-node kotilo-kit-cli-1.1.2.cjs base64 decode < in.txt
+node kotilo-kit-cli-v1.1.3.cjs base64 decode < in.txt
 ```
 
 Details are on the [CLI](CLI) page.

@@ -1,6 +1,6 @@
 # Tools
 
-Kit 1.1.2 has 31 built-in tools in seven categories. Every tool works on text from the clipboard or the input panel and produces text or a table. Each one is also available from the [CLI](CLI) under its id, and can be used as a step in a [pipeline](Pipelines).
+Kit 1.1.3 has 31 built-in tools in seven categories. Every tool works on text from the clipboard or the input panel and produces text or a table. Each one is also available from the [CLI](CLI) under its id, and can be used as a step in a [pipeline](Pipelines).
 
 In the tables below, the first column is the name shown in Kit, with the tool id in backticks (the id is what you type in the CLI and in pipeline files). The option names are the labels you see in the full window; in the CLI they are written as flags in camelCase or kebab-case, for example `--sortKeys` or `--sort-keys`. Run `kotilo kit <tool> --help` for the exact flags and defaults of any tool.
 
